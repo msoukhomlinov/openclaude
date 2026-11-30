@@ -13,8 +13,6 @@
 name: Install hygiene
 
 on:
-  schedule:
-    - cron: '17 6 * * *' # daily, off the top-of-hour rush
   workflow_dispatch:
 
 permissions:
